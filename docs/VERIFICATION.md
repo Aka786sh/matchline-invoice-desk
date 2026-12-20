@@ -20,3 +20,5 @@ Docker was unavailable in the local environment. The PostgreSQL and n8n runtime 
 No live language-model request was made because no model credential was available. The adapter is covered by tests with simulated provider responses. Public hosting has not been provisioned.
 
 The package installation reported dependency advisories. They remain unassessed. Cybersecurity controls and assessment are outside this implementation. The workspace is intended for synthetic demonstrations.
+
+GitHub rejected publication of the active workflow due to the connected account's available scope. The repository includes its reference file at `docs/ci-workflow.yml`. The local workspace retains `.github/workflows/ci.yml`.

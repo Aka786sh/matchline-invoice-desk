@@ -36,7 +36,7 @@ The initial customer scenario is Harbor Retail, a fictional distributor. Its pri
 - Review decisions, corrections, event history, replay-safe intake IDs and workflow reruns.
 - A golden evaluation suite with retrieval, outcome and citation measurements.
 - An n8n intake workflow and public adapters for reference rates and federal contract awards.
-- React and TypeScript workspace, FastAPI API, Docker Compose and CI.
+- React and TypeScript workspace, FastAPI API and Docker Compose.
 
 ## Architecture
 
@@ -79,6 +79,8 @@ Read [Architecture](ARCHITECTURE.md), [Evaluation](EVALUATION.md), [Output relia
 The [verification record](docs/VERIFICATION.md) distinguishes local checks from unverified services.
 
 The [evaluation screenshot](docs/evaluations.jpg) shows the report generated in the local workspace.
+
+The GitHub Actions workflow is provided as [a reference file](docs/ci-workflow.yml). Place it at `.github/workflows/ci.yml` to enable CI. The local workspace already contains the active workflow.
 
 ## Scope and limitations
 
